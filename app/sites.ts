@@ -206,5 +206,10 @@ export const allSites: Site[] = [
 	name: "Alex Aridgides",
 	year: 2028,
 	website: "https://alexaridgides.com/"
+  },
+  {
+    name: "Neel Sani",
+    year: 2028,
+    website: "https://neels.dev"
   }
 ];
